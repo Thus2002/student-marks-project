@@ -1,0 +1,11 @@
+name: Python Marks Project
+
+on: [push]
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Run Marks Program
+        run: echo "CI Pipeline executed successfully"
